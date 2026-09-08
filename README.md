@@ -48,9 +48,9 @@ WrenWen 是一套长期运行中的个人自用 AI 伴侣系统：自研 agent �
 
 ### 2.0 一图看全系统
 
-[![WrenWen 系统总架构全图](assets/architecture-full.png)](assets/architecture-full.png)
+[![WrenWen 系统总架构全图](assets/architecture-full.png)](https://raw.githubusercontent.com/ssxl0126/WrenWen/main/assets/architecture-full.png)
 
-*（点开看大图，2400×4738）*
+*（GitHub 上默认缩到页宽、字会看不清，点图打开原图：2400×4738）*
 
 九节按数据流纵排：用户来了 → 这一轮 agent 看见什么 → agent 的手 → 出口 → 落账与沉淀 → agent 自己起意（六条不需要用户开口的起轮线）→ 到用户眼前 → 后台节律 → 用户能看见的。左边虚线是唯一闭环：沉淀下来的记忆被召回进下一轮——**agent「记得」不是模型记住了，是每一轮重新拼给它看**。
 
