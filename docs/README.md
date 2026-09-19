@@ -7,7 +7,7 @@
 
 ## 目录
 
-没有 00：系统总览就是主仓库的 [README](../README.md)，这里从 01 开始。
+没有 00：系统总览就是主仓库的 [README](../README.md)，各章在 [architecture/](../architecture/)，这里从 01 开始。
 
 | 文档 | 你能直接拿走的 |
 |---|---|
